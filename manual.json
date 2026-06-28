@@ -1,0 +1,12 @@
+[
+  {
+    "name": "NHSBSA PPC 2",
+    "amount": "11.45",
+    "interval_days": 30
+  },
+  {
+    "name": "SKY TV",
+    "amount": "14.00",
+    "interval_days": 30
+  }
+]
